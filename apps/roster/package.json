@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "convex": "^1.25.0",
+    "convex": "^1.48.0",
     "jose": "^6.2.10",
     "nodemailer": "^10.0.9",
     "react": "^19.1.0",
